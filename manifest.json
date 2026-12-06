@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "status": "available",
   "channel": "early-access",
-  "releaseId": "454663768",
-  "versionName": "0.17.0",
-  "versionCode": 30,
-  "publishedAt": "2026-11-22T18:40:04Z",
+  "releaseId": "471354341",
+  "versionName": "0.17.1",
+  "versionCode": 31,
+  "publishedAt": "2026-12-06T16:42:16Z",
   "minAndroidApi": 33,
   "apk": {
-    "name": "filesteward-ai-0.17.0-universal.apk",
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.17.0/filesteward-ai-0.17.0-universal.apk",
+    "name": "filesteward-ai-0.17.1-universal.apk",
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.17.1/filesteward-ai-0.17.1-universal.apk",
     "sizeBytes": 49707602,
-    "sha256": "5486f9a56e74ccd35a1981d19c27cca324787707cffb48fd825f9387c99299ea"
+    "sha256": "1388a409a5279dff363a63b1900a29b191084180aa30ae4666152754431fbd69"
   },
   "notes": {
     "summary": [
-      "New Diagnostics page in Settings: see what ran in the background and what went wrong.",
-      "Share one log file when something misbehaves, so the cause can be found quickly.",
-      "Applying changes no longer fails when the app is already in the background."
+      "Large Google Drive cleanups can be selected and applied again.",
+      "Changes that were wrongly marked Needs review are ready again when you open them.",
+      "Applying thousands of Drive changes no longer stops when Drive asks the app to slow down."
     ],
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.17.0"
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.17.1"
   },
-  "checkedAt": "2026-11-22T18:40:05.303Z"
+  "checkedAt": "2026-12-06T16:42:16.531Z"
 }
