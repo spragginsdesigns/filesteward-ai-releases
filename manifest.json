@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "status": "available",
   "channel": "early-access",
-  "releaseId": "471365703",
-  "versionName": "0.17.2",
-  "versionCode": 32,
-  "publishedAt": "2026-12-06T16:56:39Z",
+  "releaseId": "471512029",
+  "versionName": "0.17.3",
+  "versionCode": 33,
+  "publishedAt": "2026-12-06T20:27:41Z",
   "minAndroidApi": 33,
   "apk": {
-    "name": "filesteward-ai-0.17.2-universal.apk",
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.17.2/filesteward-ai-0.17.2-universal.apk",
-    "sizeBytes": 49723990,
-    "sha256": "c65e8c1e319695ca591ff02934dec02a8d895b72ccccb584625903c7d68a98be"
+    "name": "filesteward-ai-0.17.3-universal.apk",
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.17.3/filesteward-ai-0.17.3-universal.apk",
+    "sizeBytes": 49723986,
+    "sha256": "e16414c3c0536abd4b05ffe416ec150fca6513ee2c2417a595545dc54f912b40"
   },
   "notes": {
     "summary": [
-      "A change is only held back for review when something is actually wrong with its file.",
-      "Applies to phone files as well as Google Drive.",
-      "If one file can't be checked while applying, the rest still go through."
+      "Duplicates are no longer trashed out of folders they belong to.",
+      "Wrong trash changes from an older plan are stopped, even partway through applying.",
+      "Undo all on a big Google Drive change keeps going after you leave the screen."
     ],
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.17.2"
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.17.3"
   },
-  "checkedAt": "2026-12-06T16:56:40.015Z"
+  "checkedAt": "2026-12-06T20:27:41.464Z"
 }
