@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "status": "available",
   "channel": "early-access",
-  "releaseId": "471716380",
-  "versionName": "0.18.0",
-  "versionCode": 34,
-  "publishedAt": "2026-12-07T01:58:09Z",
+  "releaseId": "472973535",
+  "versionName": "0.19.0",
+  "versionCode": 35,
+  "publishedAt": "2026-12-07T22:29:23Z",
   "minAndroidApi": 33,
   "apk": {
-    "name": "filesteward-ai-0.18.0-universal.apk",
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.18.0/filesteward-ai-0.18.0-universal.apk",
-    "sizeBytes": 49871442,
-    "sha256": "571252d33683f1da6505eac869c8eb0008b09cd340bb31065670eb277df69982"
+    "name": "filesteward-ai-0.19.0-universal.apk",
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.19.0/filesteward-ai-0.19.0-universal.apk",
+    "sizeBytes": 50281230,
+    "sha256": "e57f9021bdef5b97120cb8e34bacb940802da51805cd47a463796520f7e06b64"
   },
   "notes": {
     "summary": [
-      "Every change FileSteward makes is now listed in Past runs, with Undo all.",
-      "Applying stops right away when something is wrong, and you can tap Stop.",
-      "Project folders, like unzipped code or font folders, are never pulled apart."
+      "Ask about a shared screenshot or document, inspect the source, and save an answer.",
+      "Create routines in chat for receipt reports, file summaries and approved filing tasks.",
+      "Search on device or with AI, read later pages, and find text in screenshots again."
     ],
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.18.0"
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.19.0"
   },
-  "checkedAt": "2026-12-07T01:58:10.393Z"
+  "checkedAt": "2026-12-07T22:29:23.884Z"
 }
