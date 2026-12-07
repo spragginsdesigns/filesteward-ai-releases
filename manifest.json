@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "status": "available",
   "channel": "early-access",
-  "releaseId": "471512029",
-  "versionName": "0.17.3",
-  "versionCode": 33,
-  "publishedAt": "2026-12-06T20:27:41Z",
+  "releaseId": "471716380",
+  "versionName": "0.18.0",
+  "versionCode": 34,
+  "publishedAt": "2026-12-07T01:58:09Z",
   "minAndroidApi": 33,
   "apk": {
-    "name": "filesteward-ai-0.17.3-universal.apk",
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.17.3/filesteward-ai-0.17.3-universal.apk",
-    "sizeBytes": 49723986,
-    "sha256": "e16414c3c0536abd4b05ffe416ec150fca6513ee2c2417a595545dc54f912b40"
+    "name": "filesteward-ai-0.18.0-universal.apk",
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.18.0/filesteward-ai-0.18.0-universal.apk",
+    "sizeBytes": 49871442,
+    "sha256": "571252d33683f1da6505eac869c8eb0008b09cd340bb31065670eb277df69982"
   },
   "notes": {
     "summary": [
-      "Duplicates are no longer trashed out of folders they belong to.",
-      "Wrong trash changes from an older plan are stopped, even partway through applying.",
-      "Undo all on a big Google Drive change keeps going after you leave the screen."
+      "Every change FileSteward makes is now listed in Past runs, with Undo all.",
+      "Applying stops right away when something is wrong, and you can tap Stop.",
+      "Project folders, like unzipped code or font folders, are never pulled apart."
     ],
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.17.3"
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.18.0"
   },
-  "checkedAt": "2026-12-06T20:27:41.464Z"
+  "checkedAt": "2026-12-07T01:58:10.393Z"
 }
