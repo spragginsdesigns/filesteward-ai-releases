@@ -2,24 +2,23 @@
   "schemaVersion": 1,
   "status": "available",
   "channel": "early-access",
-  "releaseId": "472973535",
-  "versionName": "0.19.0",
-  "versionCode": 35,
-  "publishedAt": "2026-12-07T22:29:23Z",
+  "releaseId": "479012687",
+  "versionName": "0.19.1",
+  "versionCode": 36,
+  "publishedAt": "2026-12-12T00:16:39Z",
   "minAndroidApi": 33,
   "apk": {
-    "name": "filesteward-ai-0.19.0-universal.apk",
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.19.0/filesteward-ai-0.19.0-universal.apk",
+    "name": "filesteward-ai-0.19.1-universal.apk",
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.19.1/filesteward-ai-0.19.1-universal.apk",
     "sizeBytes": 50281230,
-    "sha256": "e57f9021bdef5b97120cb8e34bacb940802da51805cd47a463796520f7e06b64"
+    "sha256": "a3cb7a126c75a5522c991de2e1eca69e8f71a0b58d895e782310a86cf196b19c"
   },
   "notes": {
     "summary": [
-      "Ask about a shared screenshot or document, inspect the source, and save an answer.",
-      "Create routines in chat for receipt reports, file summaries and approved filing tasks.",
-      "Search on device or with AI, read later pages, and find text in screenshots again."
+      "Fixes the daily \"Steward could not analyze screenshots\" notification.",
+      "Screenshot cleanup keeps going when one of the AI provider's servers cannot read images."
     ],
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.19.0"
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.19.1"
   },
-  "checkedAt": "2026-12-07T22:29:23.884Z"
+  "checkedAt": "2026-12-12T00:16:40.016Z"
 }
