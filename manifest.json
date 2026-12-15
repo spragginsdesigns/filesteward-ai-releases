@@ -2,23 +2,23 @@
   "schemaVersion": 1,
   "status": "available",
   "channel": "early-access",
-  "releaseId": "479012687",
-  "versionName": "0.19.1",
-  "versionCode": 36,
-  "publishedAt": "2026-12-12T00:16:39Z",
+  "releaseId": "483098499",
+  "versionName": "0.19.2",
+  "versionCode": 37,
+  "publishedAt": "2026-12-15T11:13:50Z",
   "minAndroidApi": 33,
   "apk": {
-    "name": "filesteward-ai-0.19.1-universal.apk",
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.19.1/filesteward-ai-0.19.1-universal.apk",
-    "sizeBytes": 50281230,
-    "sha256": "a3cb7a126c75a5522c991de2e1eca69e8f71a0b58d895e782310a86cf196b19c"
+    "name": "filesteward-ai-0.19.2-universal.apk",
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.19.2/filesteward-ai-0.19.2-universal.apk",
+    "sizeBytes": 50281234,
+    "sha256": "d174b638c9761ff674a5efe58b2a5612ca5b9d0bf72197368843df39325e399c"
   },
   "notes": {
     "summary": [
-      "Fixes the daily \"Steward could not analyze screenshots\" notification.",
-      "Screenshot cleanup keeps going when one of the AI provider's servers cannot read images."
+      "Assistant and screenshot cleanup now use a new default model.",
+      "Fixes requests that could fail with HTTP 400 during chat and image checks."
     ],
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.19.1"
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.19.2"
   },
-  "checkedAt": "2026-12-12T00:16:40.016Z"
+  "checkedAt": "2026-12-15T11:13:50.906Z"
 }
