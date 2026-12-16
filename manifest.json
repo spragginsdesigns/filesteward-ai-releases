@@ -2,23 +2,24 @@
   "schemaVersion": 1,
   "status": "available",
   "channel": "early-access",
-  "releaseId": "483098499",
-  "versionName": "0.19.2",
-  "versionCode": 37,
-  "publishedAt": "2026-12-15T11:13:50Z",
+  "releaseId": "484069907",
+  "versionName": "0.19.3",
+  "versionCode": 38,
+  "publishedAt": "2026-12-16T00:16:11Z",
   "minAndroidApi": 33,
   "apk": {
-    "name": "filesteward-ai-0.19.2-universal.apk",
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.19.2/filesteward-ai-0.19.2-universal.apk",
-    "sizeBytes": 50281234,
-    "sha256": "d174b638c9761ff674a5efe58b2a5612ca5b9d0bf72197368843df39325e399c"
+    "name": "filesteward-ai-0.19.3-universal.apk",
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/download/v0.19.3/filesteward-ai-0.19.3-universal.apk",
+    "sizeBytes": 50297614,
+    "sha256": "f5c53ca8368f6222f1834a0838538a4841acdb54c94a966e9c541b918e27884a"
   },
   "notes": {
     "summary": [
-      "Assistant and screenshot cleanup now use a new default model.",
-      "Fixes requests that could fail with HTTP 400 during chat and image checks."
+      "Recheck can find a moved or renamed file and make its change selectable again.",
+      "Review shows why a change is blocked and lets you search for a missing file.",
+      "The assistant checks that a file is available before suggesting a move, rename or trash."
     ],
-    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.19.2"
+    "url": "https://github.com/spragginsdesigns/filesteward-ai-releases/releases/tag/v0.19.3"
   },
-  "checkedAt": "2026-12-15T11:13:50.906Z"
+  "checkedAt": "2026-12-16T00:16:11.897Z"
 }
